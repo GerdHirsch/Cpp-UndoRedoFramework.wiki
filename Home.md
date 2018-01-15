@@ -30,8 +30,8 @@ and programmable multiple Commands
 Tests are provided in folder Test
 for UndoRedoStack, UndoRedoManager and CompositeCommand  
 and are usage examples based on a simple Calculator and Plus and Minus Commands  
-Common Test Base is class UndoRedoTest
-Because the implementation uses exlusiv delegation or inheritance, the tests are implemented as C++ templates, so the are able to handle this.
+Common Test Base is class UndoRedoTest.
+Because the implementation of UndoRedoManager uses exlusiv delegation or inheritance, the tests are implemented as C++ templates, so they are able to handle this.
 The tests are based on the C++ Unit Test Easy CUTE Framework: http://cute-test.com/
 
 # Purpose of the Repository
