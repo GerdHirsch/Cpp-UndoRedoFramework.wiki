@@ -33,6 +33,7 @@ and are usage examples based on a simple Calculator and Plus and Minus Commands
 Common Test Base is class UndoRedoTest.
 Because the implementation of UndoRedoManager uses exlusiv delegation or inheritance, the tests are implemented as C++ templates, so they are able to handle this.
 The tests are based on the C++ Unit Test Easy CUTE Framework: http://cute-test.com/
+[Test Design](https://github.com/GerdHirsch/Cpp-UndoRedoFramework/wiki/Test-Design) is based on the Template Method Pattern.
 
 # Purpose of the Repository
 Purpose of this Repository is to provide an educational starting point for design and implementation considerations as well as for test driven development. Therefore, there is a folder (UndoRedoCustomized) with a predefined custom implementation with empty methods and a test project (UndoRedoCustomizedTest) for that implementation. In our C++ Workshop, we will discus and implement the framework based on the tests as requirement specification in the folder Test.
