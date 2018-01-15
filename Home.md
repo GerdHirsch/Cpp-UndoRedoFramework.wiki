@@ -5,7 +5,7 @@ A detailed documentation is found in my OODPScript.pdf
 Ask for Workshops and Scripts at http://www.gerdhirsch.de/Seminare.html
 
 Abstractions used by applications are:
-* Command to implement application specific Commands, 
+* Command to implement application specific Commands
 * UndoRedoManager to manage undo, redo and state changes of the application
 * CompositeCommand to manage multiple Commands as one
 * UndoRedoStack, to manage only undo and redo with out state changes
