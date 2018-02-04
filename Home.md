@@ -1,6 +1,7 @@
 # Purpose of the Repository
 Purpose of this Repository is to provide an educational starting point for design and implementation considerations as well as for test driven development. Therefore, there is a folder (UndoRedoCustomized) with a predefined custom implementation with empty methods and a test project (UndoRedoCustomizedTest) for that 
-implementation: see [Test Design](https://github.com/GerdHirsch/Cpp-UndoRedoFramework/wiki/Test-Design) 
+implementation: see [Test Design](https://github.com/GerdHirsch/Cpp-UndoRedoFramework/wiki/Test-Design)
+
 In our C++ Workshop, we will discus and implement the framework based on the tests as requirement specification in the folder Test.
 
 # Purpose of the Undo Redo Framework
