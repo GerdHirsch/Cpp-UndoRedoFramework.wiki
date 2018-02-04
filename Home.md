@@ -31,6 +31,7 @@ Tests are provided in folder Test
 for UndoRedoStack, UndoRedoManager and CompositeCommand. 
 They are also usage examples based on a simple Calculator and Plus and Minus Commands. 
 The tests are based on the C++ Unit Test Easy CUTE Framework: http://cute-test.com/
+
 [Test Design](https://github.com/GerdHirsch/Cpp-UndoRedoFramework/wiki/Test-Design) is based on the Template Method Pattern.
 
 ## Customization
