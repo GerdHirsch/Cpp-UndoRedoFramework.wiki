@@ -11,4 +11,5 @@ The Design is based on the Template Method and the Factory Method Pattern of the
 
 The project UndoRedoDefaultTest specifies the default implementations of the framework as SUT to the tests.
 
+## Customizing
 As a starting point to customize the implementations in a C++ Workshop, there are projects UndoRedoCustomizedTest and UndoRedoCustomized. You must link UndoRedoCustomizedTest with the static library of UndoRedoTestCute.
