@@ -17,9 +17,9 @@ The Framework provides for each Abstraction a default implementation *Impl.
 ## Command Pattern (GoF)
 This Framework is based on the Design Patterns of the GoF  
 called Command Pattern  and Composite Pattern.
-UndoRedoManager is Invoker  
-it establishes the possibility to track modifications
-UndoRedoManager extends UndoRedoStack  
+UndoRedoManager is Invoker,
+it establishes the possibility to track modifications.
+ 
 UndoRedoStack is the common infrastructure for UndoRedoManager and CompositeCommand
 
 ## Composite Pattern (GoF)
@@ -34,9 +34,8 @@ The tests are based on the C++ Unit Test Easy CUTE Framework: http://cute-test.c
 
 [Test Design](https://github.com/GerdHirsch/Cpp-UndoRedoFramework/wiki/Test-Design) is based on the Template Method Pattern.
 
-## Customization
-For C++ workshops there is a 
-
 # Purpose of the Repository
-Purpose of this Repository is to provide an educational starting point for design and implementation considerations as well as for test driven development. Therefore, there is a folder (UndoRedoCustomized) with a predefined custom implementation with empty methods and a test project (UndoRedoCustomizedTest) for that implementation. In our C++ Workshop, we will discus and implement the framework based on the tests as requirement specification in the folder Test.
+Purpose of this Repository is to provide an educational starting point for design and implementation considerations as well as for test driven development. Therefore, there is a folder (UndoRedoCustomized) with a predefined custom implementation with empty methods and a test project (UndoRedoCustomizedTest) for that 
+implementation: see [Test Design](https://github.com/GerdHirsch/Cpp-UndoRedoFramework/wiki/Test-Design) 
+In our C++ Workshop, we will discus and implement the framework based on the tests as requirement specification in the folder Test.
 
