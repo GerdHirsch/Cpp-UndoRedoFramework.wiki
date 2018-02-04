@@ -1,6 +1,14 @@
 # Test Design
-There are tests provided for each abstraction in the framework in Project UndoRedoTestCute which is a static library.
-The objectiv of the Test Design is to provide all test to all Implementations without
-the need to change the the library.
+
+
+There are tests provided for each abstraction (UndoRedoStack, UndoRedoManager and CompositeCommand) in the framework in project Test/UndoRedoTestCute which is a static library.
+Common Test Base is class UndoRedoTest.
+Because the implementation of UndoRedoManager uses exlusiv either delegation or virtual inheritance, the tests are implemented as C++ templates, so they are able to handle this.
+
+The objectiv of the test design is to provide all test to all implementations without
+the need to change the library.
 The Design is based on the Template Method and the Factory Method Pattern of the GoF. 
-The project UndoRedoDefaultTest provides the default implementations of the framework to the tests.
+
+The project UndoRedoDefaultTest specifies the default implementations of the framework as SUT to the tests.
+
+As a starting point to customize the implementations in a C++ Workshop, there are projects UndoRedoCustomizedTest and UndoRedoCustomized. You must link UndoRedoCustomizedTest with the static library of UndoRedoTestCute.
