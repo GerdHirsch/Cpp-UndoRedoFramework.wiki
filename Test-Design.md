@@ -10,4 +10,4 @@ Because the implementation of UndoRedoManager uses exlusiv either delegation or 
 The project UndoRedoDefaultTest specifies the default implementations of the framework as SUT to the tests.
 
 ## Customizing
-As a starting point to customize the implementations in a C++ Workshop, there are projects UndoRedoCustomizedTest and UndoRedoCustomized. You must link UndoRedoCustomizedTest with the static library of UndoRedoTestCute. Write your own impelementations in UndoRedoCustomized and spezify them as SUT in UndoRedoCustomizedTest as it is prepared for UndoRedoStack.
+As a starting point to customize the implementations in a C++ Workshop, the projects UndoRedoCustomizedTest and UndoRedoCustomized are provided. You must link UndoRedoCustomizedTest with the static library of UndoRedoTestCute. Write your own impelementations in UndoRedoCustomized and spezify them as SUT in UndoRedoCustomizedTest as it is prepared for UndoRedoStack.
