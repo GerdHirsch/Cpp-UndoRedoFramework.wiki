@@ -11,3 +11,5 @@ The project UndoRedoDefaultTest specifies the default implementations of the fra
 
 ## Customizing
 As a starting point to customize the implementations in a C++ Workshop, the projects UndoRedoCustomizedTest and UndoRedoCustomized are provided. You must link UndoRedoCustomizedTest with the static library of UndoRedoTestCute for the purpose of testing your CompositeCommand implementation. Write your own implementations in UndoRedoCustomized and spezify them as SUT in UndoRedoCustomizedTest as it is prepared for UndoRedoStack.
+
+![Test classes](https://github.com/GerdHirsch/Cpp-UndoRedoFramework/blob/master/Test/UndoRedoTestCute/CUTETestDesign.png)
